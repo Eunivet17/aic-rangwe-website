@@ -1,10 +1,10 @@
 
 /* =====================================
    AIC RANGWE CYDC WEBSITE
-   COMPLETE CSS STYLESHEET
+   COMPLETE STYLESHEET
 ===================================== */
 
-/* 1. GENERAL SETTINGS */
+/* GENERAL SETTINGS */
 * {
     margin: 0;
     padding: 0;
@@ -17,45 +17,70 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #ffffff;
+    background: #FFFFFF;
     color: #333333;
     line-height: 1.7;
 }
 
-/* 2. HEADER */
-header {
-    background-color: #17365D;
+/* HEADER */
+.site-header {
+    background: #17365D;
     color: white;
-    text-align: center;
-    padding: 25px 15px;
+    padding: 20px 5%;
 }
 
-header h1 {
+/* LOGO AND BRAND */
+.brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+.brand a {
+    display: inline-flex;
+}
+
+.site-logo {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+    padding: 5px;
+    transition: 0.3s;
+}
+
+.site-logo:hover {
+    transform: scale(1.05);
+}
+
+.brand-text h1 {
     font-size: 30px;
-    margin-bottom: 8px;
+    color: white;
 }
 
-header p {
+.brand-text p {
     font-size: 16px;
 }
 
-/* 3. LOGO */
-.logo {
-    width: 160px;
-    height: auto;
-    display: block;
-    margin: 0 auto 15px;
+.brand-text span {
+    color: #FACC15;
+    font-size: 14px;
 }
 
-/* 4. NAVIGATION BAR */
+/* NAVIGATION */
 nav {
-    background-color: #166534;
+    background: #166534;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
     gap: 10px;
     padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
 }
 
 nav a {
@@ -68,17 +93,18 @@ nav a {
 }
 
 nav a:hover {
-    background-color: #ffffff;
+    background: white;
     color: #166534;
 }
 
-/* 5. HERO SECTION */
+/* HERO */
 .hero {
-    background: linear-gradient(
-        rgba(20, 83, 45, 0.85),
-        rgba(34, 160, 107, 0.85)
-    ),
-    url("images/community.jpg");
+    background:
+        linear-gradient(
+            rgba(20,83,45,0.85),
+            rgba(34,160,107,0.85)
+        ),
+        url("images/community.jpg");
 
     background-size: cover;
     background-position: center;
@@ -92,16 +118,22 @@ nav a:hover {
     margin-bottom: 15px;
 }
 
+.hero h3 {
+    color: #FACC15;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
 .hero p {
     font-size: 18px;
-    max-width: 750px;
+    max-width: 800px;
     margin: 0 auto 25px;
 }
 
-/* 6. BUTTONS */
+/* BUTTON */
 .btn {
     display: inline-block;
-    background-color: #D6A83F;
+    background: #D6A83F;
     color: #17365D;
     text-decoration: none;
     padding: 13px 25px;
@@ -111,74 +143,63 @@ nav a:hover {
 }
 
 .btn:hover {
-    background-color: white;
+    background: white;
     color: #166534;
     transform: translateY(-3px);
 }
 
-/* 7. GENERAL SECTIONS */
+/* GENERAL SECTIONS */
 section {
     padding: 50px 8%;
+    text-align: center;
 }
 
 section h2 {
     color: #17365D;
-    text-align: center;
-    font-size: 28px;
+    font-size: 30px;
     margin-bottom: 20px;
 }
 
 section p {
-    font-size: 16px;
-    line-height: 1.8;
+    max-width: 850px;
+    margin: 12px auto;
 }
 
-/* 8. ABOUT SECTION */
+/* ABOUT */
 .about {
-    background-color: #ffffff;
-    text-align: center;
+    background: white;
 }
 
-.about p {
-    max-width: 850px;
-    margin: 0 auto 15px;
+/* MISSION */
+.mission {
+    background: #F4F6F8;
 }
 
-/* 9. VISION AND MISSION */
+/* VISION */
 .vision-mission {
-    background-color: #F4F6F8;
-    text-align: center;
+    background: white;
 }
 
-.vision-mission h2 {
-    color: #17365D;
-    margin: 25px 0 15px;
+/* CORE VALUES */
+.core-values {
+    background: #F4F6F8;
 }
 
-.vision-mission p {
-    color: #333333;
-    max-width: 850px;
-    margin: 0 auto 20px;
-}
-
-/* 10. CORE VALUES */
 .values-container {
     display: grid;
-    grid-template-columns: repeat(
-        auto-fit,
-        minmax(180px, 1fr)
-    );
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
     gap: 20px;
     margin-top: 30px;
 }
 
 .value-card {
-    background-color: white;
+    background: white;
     padding: 25px 18px;
     border-radius: 12px;
-    text-align: center;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border-bottom: 4px solid #166534;
+    transition: 0.3s;
 }
 
 .value-card:hover {
@@ -188,62 +209,58 @@ section p {
 .value-card h3 {
     color: #166534;
     margin-bottom: 12px;
-    font-size: 21px;
 }
 
-.value-card p {
-    font-size: 15px;
-}
-
-/* 11. ACTIVITIES SECTION */
+/* ACTIVITIES */
 .activities {
-    background-color: #ffffff;
-    text-align: center;
+    background: white;
 }
 
-/* 12. IMAGE GALLERY */
+/* IMAGE GALLERY */
 .gallery {
     display: grid;
-    grid-template-columns: repeat(
-        auto-fit,
-        minmax(220px, 1fr)
-    );
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
     gap: 20px;
     margin-top: 25px;
 }
 
 .gallery img {
     width: 100%;
-    height: 220px;
+    height: 230px;
     object-fit: cover;
     border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
-    transition: transform 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    transition: 0.3s;
 }
 
 .gallery img:hover {
     transform: scale(1.04);
 }
 
-/* 13. PROGRAMS SECTION */
+/* PROGRAMS */
 .programs {
-    background-color: #F4F6F8;
+    background: #F4F6F8;
 }
 
 .programs-container {
     display: grid;
-    grid-template-columns: repeat(
-        auto-fit,
-        minmax(220px, 1fr)
-    );
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
     gap: 20px;
 }
 
 .program-card {
-    background-color: white;
-    padding: 25px;
+    background: white;
+    padding: 30px 20px;
     border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    border-top: 4px solid #166534;
+    transition: 0.3s;
+}
+
+.program-card:hover {
+    transform: translateY(-5px);
 }
 
 .program-card h3 {
@@ -251,16 +268,15 @@ section p {
     margin-bottom: 10px;
 }
 
-/* 14. QUICK LINKS */
+/* QUICK LINKS */
 .quick-links {
-    background-color: #F4F6F8;
-    text-align: center;
+    background: #F4F6F8;
 }
 
 .quick-links a {
     display: inline-block;
     color: white;
-    background-color: #166534;
+    background: #166534;
     text-decoration: none;
     padding: 12px 20px;
     margin: 8px;
@@ -269,62 +285,62 @@ section p {
 }
 
 .quick-links a:hover {
-    background-color: #17365D;
+    background: #17365D;
     transform: translateY(-3px);
 }
 
-/* 15. CONTACT SECTION */
-.contact {
-    background-color: white;
-    text-align: center;
-}
-
-.contact p {
-    margin-bottom: 10px;
-}
-
-/* 16. CONTACT FORM */
-.contact-form {
-    max-width: 600px;
-    margin: 25px auto;
-    text-align: left;
-}
-
-.contact-form input,
-.contact-form textarea {
-    width: 100%;
-    padding: 13px;
-    margin-bottom: 15px;
-    border: 1px solid #cccccc;
-    border-radius: 6px;
-    font-family: inherit;
-    font-size: 15px;
-}
-
-.contact-form textarea {
-    min-height: 130px;
-    resize: vertical;
-}
-
-.contact-form button {
-    border: none;
-    cursor: pointer;
-    font-size: 16px;
-}
-
-/* 17. FOOTER */
+/* FOOTER */
 footer {
-    background-color: #17365D;
+    background: #17365D;
     color: white;
     text-align: center;
-    padding: 25px 15px;
+    padding: 35px 15px 20px;
 }
 
-footer p {
+.footer-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.footer-brand img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+    padding: 4px;
+}
+
+.footer-brand h2 {
+    font-size: 22px;
+    color: white;
+}
+
+.footer-links {
+    margin: 25px 0;
+}
+
+.footer-links a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 8px 12px;
+}
+
+.footer-links a:hover {
+    color: #FACC15;
+}
+
+.copyright {
+    border-top: 1px solid #ffffff40;
+    padding-top: 20px;
     font-size: 14px;
 }
 
-/* 18. ANIMATIONS */
+/* ANIMATIONS */
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -338,24 +354,27 @@ footer p {
 }
 
 .hero h2,
+.hero h3,
 .hero p,
 .hero .btn {
     animation: fadeIn 1s ease;
 }
 
-/* 19. RESPONSIVE DESIGN */
+/* RESPONSIVE DESIGN */
 @media (max-width: 768px) {
 
-    header h1 {
+    .brand {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .site-logo {
+        width: 90px;
+        height: 90px;
+    }
+
+    .brand-text h1 {
         font-size: 24px;
-    }
-
-    .hero {
-        padding: 70px 15px;
-    }
-
-    .hero h2 {
-        font-size: 28px;
     }
 
     nav {
@@ -367,20 +386,31 @@ footer p {
         text-align: center;
     }
 
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
     section {
-        padding: 35px 5%;
+        padding: 40px 5%;
     }
 }
 
-/* 20. SMALL MOBILE SCREENS */
 @media (max-width: 480px) {
 
-    header h1 {
+    .brand-text h1 {
         font-size: 21px;
     }
 
     .hero h2 {
-        font-size: 24px;
+        font-size: 25px;
+    }
+
+    .hero h3 {
+        font-size: 21px;
     }
 
     .hero p {
@@ -388,14 +418,14 @@ footer p {
     }
 
     section h2 {
-        font-size: 23px;
+        font-size: 25px;
     }
 
     .gallery img {
         height: 190px;
     }
 
-    .btn {
-        padding: 11px 20px;
+    .footer-brand h2 {
+        font-size: 17px;
     }
 }
