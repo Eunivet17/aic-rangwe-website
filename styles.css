@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 /* GENERAL SETTINGS */
 * {
@@ -1508,11 +1509,659 @@ footer p {
 /* TABLETS */
 @media (max-width: 900px) {
     .card-grid {
+=======
+ <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+<<<<<<< HEAD
+/* ==========================================
+   AIC RANGWE - PROGRAMS PAGE
+   KE0271 RANGWE
+========================================== */
+
+.aic-programs-page {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #26382B;
+    background: #F4F7F3;
+}
+
+.aic-programs-page * {
+    box-sizing: border-box;
+}
+
+/* HEADER */
+
+.aic-header {
+    min-height: 90px;
+    padding: 12px 6%;
+    background: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: relative;
+    z-index: 10;
+}
+
+.aic-brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.aic-brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.aic-brand h2 {
+    color: #2E7D32;
+    font-size: 23px;
+    margin: 0;
+}
+
+.aic-brand p {
+    color: #A67C16;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 5px 0 0;
+}
+
+/* NAVIGATION */
+
+.aic-navigation {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.aic-navigation a {
+    text-decoration: none;
+    color: #244D29;
+    font-weight: bold;
+    padding: 12px 16px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.aic-navigation a:hover,
+.aic-navigation a.active {
+    background: #2E7D32;
+    color: #FFFFFF;
+}
+
+/* HERO */
+
+.aic-program-hero {
+    min-height: 390px;
+    background: linear-gradient(
+        120deg,
+        #174B27,
+        #2E7D32,
+        #397E43
+    );
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 65px 10%;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 7px solid #E6B84A;
+}
+
+.aic-hero-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 2;
+}
+
+.aic-hero-label {
+    display: inline-block;
+    color: #E6B84A;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.aic-hero-content h1 {
+    color: #FFFFFF;
+    font-size: clamp(40px, 6vw, 60px);
+    margin: 0 0 18px;
+}
+
+.aic-hero-content p {
+    color: #F1F5EF;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.aic-hero-button {
+    display: inline-block;
+    background: #E6B84A;
+    color: #244D29;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.aic-hero-button:hover {
+    background: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+.aic-hero-decoration {
+    color: rgba(230,184,74,0.18);
+    font-size: 230px;
+    position: absolute;
+    right: 9%;
+    top: 10px;
+}
+
+/* INTRODUCTION */
+
+.aic-program-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+    padding: 65px 20px 35px;
+}
+
+.aic-section-label {
+    color: #A67C16;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.aic-program-intro h2 {
+    color: #2E7D32;
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.aic-program-intro p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* PROGRAM CONTAINER */
+
+.aic-program-container {
+    padding: 25px 7% 75px;
+    max-width: 1350px;
+    margin: auto;
+}
+
+.aic-program-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 27px;
+}
+
+/* PROGRAM CARDS */
+
+.aic-program-card {
+    background: #FFFFFF;
+    padding: 32px 27px;
+    min-height: 265px;
+    border-radius: 15px;
+    border: 1px solid #E6EDE5;
+    box-shadow: 0 6px 20px rgba(30,70,35,0.07);
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.aic-program-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(30,70,35,0.14);
+    border-color: #E6B84A;
+}
+
+.aic-program-icon {
+    width: 68px;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #EDF5EB;
+    border-radius: 16px;
+    font-size: 35px;
+    margin-bottom: 23px;
+}
+
+.aic-card-number {
+    position: absolute;
+    top: 30px;
+    right: 25px;
+    color: #DCE7DC;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.aic-program-card h3 {
+    color: #2E7D32;
+    font-size: 21px;
+    margin: 0 0 13px;
+}
+
+.aic-program-card p {
+    color: #555555;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.aic-card-line {
+    display: block;
+    width: 45px;
+    height: 4px;
+    background: #E6B84A;
+    border-radius: 5px;
+    margin-top: 22px;
+}
+
+/* INDIVIDUAL CARD ACCENTS */
+
+.aic-program-card.education {
+    border-top: 4px solid #2E7D32;
+}
+
+.aic-program-card.sports {
+    border-top: 4px solid #E6B84A;
+}
+
+.aic-program-card.digital {
+    border-top: 4px solid #4786A0;
+}
+
+.aic-program-card.creative {
+    border-top: 4px solid #A66A9B;
+}
+
+.aic-program-card.environment {
+    border-top: 4px solid #68A66B;
+}
+
+.aic-program-card.lifeskills {
+    border-top: 4px solid #D19B42;
+}
+
+/* CLOSING MESSAGE */
+
+.aic-program-message {
+    background: #E9F1E7;
+    padding: 60px 8%;
+    text-align: center;
+    border-top: 1px solid #DCE8D9;
+}
+
+.aic-program-message div {
+    max-width: 750px;
+    margin: auto;
+}
+
+.aic-program-message span {
+    color: #A67C16;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.aic-program-message h2 {
+    color: #2E7D32;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.aic-program-message p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.aic-footer {
+    background: #183D22;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.aic-footer h2 {
+    color: #E6B84A;
+    font-size: 25px;
+    margin: 0 0 10px;
+}
+
+.aic-footer p {
+    color: #E5EEE4;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.aic-footer-line {
+    width: 65px;
+    height: 3px;
+    background: #E6B84A;
+    margin: 20px auto;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .aic-program-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .aic-header {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .aic-header {
+        flex-direction: column;
+        padding: 18px 5%;
+    }
+
+    .aic-navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .aic-navigation a {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .aic-program-hero {
+        min-height: 340px;
+        padding: 55px 7%;
+    }
+
+    .aic-hero-decoration {
+        font-size: 130px;
+        right: 2%;
+        top: 20px;
+    }
+
+    .aic-program-intro h2 {
+        font-size: 28px;
+    }
+
+    .aic-program-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aic-program-container {
+        padding: 20px 5% 50px;
+    }
+
+    .aic-program-card {
+        min-height: auto;
+    }
+
+    .aic-program-message h2 {
+        font-size: 25px;
+    }
+
+}
+
+/* AIC RANGWE STAFF PAGE */
+
+* {
+    box-sizing: border-box;
+}
+
+.aic-staff-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #F4F6F8;
+    color: #263238;
+}
+
+/* HEADER */
+
+.aic-header {
+    background: #2E7D32;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.aic-logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+}
+
+.aic-brand h2 {
+    margin: 0;
+    color: #E6B84A;
+}
+
+.aic-brand p {
+    margin: 5px 0 0;
+    font-size: 13px;
+}
+
+.aic-navigation {
+    display: flex;
+    gap: 22px;
+}
+
+.aic-navigation a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.aic-navigation a:hover,
+.aic-navigation a.active {
+    color: #E6B84A;
+}
+
+.menu-toggle {
+    display: none;
+    background: #E6B84A;
+    border: none;
+    padding: 10px 14px;
+    font-size: 22px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* HERO */
+
+.aic-staff-hero {
+    min-height: 300px;
+    background: linear-gradient(120deg, #1B5E20, #2E7D32);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+.aic-staff-hero span {
+    color: #E6B84A;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.aic-staff-hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.aic-staff-hero p {
+    font-size: 18px;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+/* INTRODUCTION */
+
+.aic-staff-intro {
+    text-align: center;
+    padding: 45px 20px 20px;
+}
+
+.aic-staff-intro h2 {
+    color: #2E7D32;
+    font-size: 30px;
+}
+
+.aic-staff-intro p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* STAFF CARDS */
+
+.aic-staff-section {
+    padding: 30px 6% 65px;
+}
+
+.aic-staff-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.aic-staff-card {
+    background: white;
+    padding: 30px 22px;
+    text-align: center;
+    border-radius: 15px;
+    border-bottom: 5px solid #2E7D32;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.aic-staff-card:hover {
+    transform: translateY(-8px);
+    border-bottom-color: #E6B84A;
+}
+
+.aic-staff-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E8F5E9;
+    border-radius: 50%;
+    font-size: 35px;
+}
+
+.aic-staff-card h3 {
+    color: #2E7D32;
+    font-size: 20px;
+}
+
+.aic-staff-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* MESSAGE */
+
+.aic-staff-message {
+    background: #E6B84A;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.aic-staff-message h2 {
+    color: #1B5E20;
+}
+
+.aic-staff-message p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.aic-footer {
+    background: #1B5E20;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.aic-footer img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+}
+
+.aic-footer h2 {
+    color: #E6B84A;
+}
+
+.aic-footer p {
+    line-height: 1.6;
+}
+
+.aic-motto {
+    color: #E6B84A;
+    font-weight: bold;
+}
+
+/* SELECTED CARD */
+
+.aic-staff-card.selected {
+    border: 3px solid #E6B84A;
+    transform: translateY(-5px);
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+    .aic-staff-grid {
+>>>>>>> 4c2a6ceafda07dd3755448ef3713230bf0211e79
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 /* MOBILE */
+<<<<<<< HEAD
 @media (max-width: 600px) {
     header {
         justify-content: center;
@@ -1589,10 +2238,69 @@ h1, h2, h3, h4 {
     text-align: center;
     padding: 11px;
     font-weight: 700;
+=======
+
+@media (max-width: 650px) {
+    .aic-header {
+        gap: 12px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .aic-navigation {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .aic-navigation.active {
+        display: flex;
+    }
+
+    .aic-staff-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aic-staff-hero h1 {
+        font-size: 32px;
+    }
+}
+/* ==========================================
+   AIC RANGWE OFFICIAL COLOUR PALETTE
+========================================== */
+
+:root {
+    --navy-blue: #17365D;
+    --forest-green: #2E7D32;
+    --warm-gold: #E6B84A;
+    --white: #FFFFFF;
+    --light-gray: #F4F6F8;
+    --dark-gray: #333333;
+}
+
+/* ==========================================
+   ACTIVITIES PAGE
+========================================== */
+
+.aic-activities-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--light-gray);
+    color: var(--dark-gray);
+}
+
+.aic-activities-page * {
+    box-sizing: border-box;
+>>>>>>> 4c2a6ceafda07dd3755448ef3713230bf0211e79
 }
 
 /* HEADER */
 
+<<<<<<< HEAD
 header {
     background: #142D4E;
     padding: 15px 6%;
@@ -1837,10 +2545,266 @@ nav a:hover {
 
 .adventure-banner .btn:hover {
     background: #C18B27;
+=======
+.aic-activities-page .aic-header {
+    background: var(--navy-blue);
+    color: var(--white);
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.aic-activities-page .aic-logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    background: var(--white);
+    border-radius: 50%;
+}
+
+.aic-activities-page .aic-brand h2 {
+    color: var(--warm-gold);
+    margin: 0;
+}
+
+.aic-activities-page .aic-brand p {
+    margin: 5px 0 0;
+    font-size: 13px;
+}
+
+.aic-activities-page .aic-navigation {
+    display: flex;
+    gap: 22px;
+}
+
+.aic-activities-page .aic-navigation a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.aic-activities-page .aic-navigation a:hover,
+.aic-activities-page .aic-navigation a.active {
+    color: var(--warm-gold);
+}
+
+.aic-activities-page .menu-toggle {
+    display: none;
+    background: var(--warm-gold);
+    color: var(--navy-blue);
+    border: none;
+    padding: 10px 14px;
+    font-size: 22px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.aic-activities-hero {
+    min-height: 340px;
+    background: var(--navy-blue);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.aic-activities-hero span {
+    color: var(--warm-gold);
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.aic-activities-hero h1 {
+    font-size: 46px;
+    margin: 18px 0;
+}
+
+.aic-activities-hero p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* INTRODUCTION */
+
+.aic-activities-intro {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    padding: 50px 20px 25px;
+}
+
+.aic-activities-intro h2 {
+    color: var(--navy-blue);
+    font-size: 30px;
+}
+
+.aic-activities-intro p {
+    color: var(--dark-gray);
+    line-height: 1.8;
+}
+
+/* ACTIVITIES GRID */
+
+.aic-activities-section {
+    padding: 30px 6% 65px;
+}
+
+.aic-activities-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* ACTIVITY CARDS */
+
+.aic-activity-card {
+    background: var(--white);
+    padding: 30px 25px;
+    text-align: center;
+    border-radius: 15px;
+    border-bottom: 5px solid var(--forest-green);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.aic-activity-card:hover {
+    transform: translateY(-7px);
+    border-bottom-color: var(--warm-gold);
+}
+
+.aic-activity-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--light-gray);
+    border: 2px solid var(--warm-gold);
+    border-radius: 50%;
+    font-size: 36px;
+}
+
+.aic-activity-card h3 {
+    color: var(--navy-blue);
+    font-size: 20px;
+}
+
+.aic-activity-card p {
+    color: var(--dark-gray);
+    line-height: 1.7;
+}
+
+/* ==========================================
+   KEY STAFF SECTION
+========================================== */
+
+.aic-key-staff {
+    background: var(--light-gray);
+    padding: 60px 6%;
+}
+
+.aic-key-staff-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.aic-key-staff-heading span {
+    color: var(--forest-green);
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.aic-key-staff-heading h2 {
+    color: var(--navy-blue);
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.aic-key-staff-heading p {
+    color: var(--dark-gray);
+    line-height: 1.7;
+}
+
+.aic-key-staff-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.aic-key-staff-card {
+    background: var(--white);
+    padding: 25px 18px;
+    text-align: center;
+    border-radius: 14px;
+    border-top: 5px solid var(--forest-green);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s ease;
+}
+
+.aic-key-staff-card:hover {
+    transform: translateY(-6px);
+    border-top-color: var(--warm-gold);
+}
+
+.aic-key-staff-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 15px;
+    background: var(--warm-gold);
+    color: var(--navy-blue);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.aic-key-staff-card h3 {
+    color: var(--navy-blue);
+    font-size: 18px;
+}
+
+.aic-key-staff-card p {
+    color: var(--dark-gray);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* CLOSING MESSAGE */
+
+.aic-activities-message {
+    background: var(--warm-gold);
+    color: var(--navy-blue);
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.aic-activities-message h2 {
+    color: var(--navy-blue);
+}
+
+.aic-activities-message p {
+    line-height: 1.8;
+>>>>>>> 4c2a6ceafda07dd3755448ef3713230bf0211e79
 }
 
 /* FOOTER */
 
+<<<<<<< HEAD
 footer {
     background: #142D4E;
     color: white;
@@ -1857,10 +2821,944 @@ footer h3 {
 footer p {
     color: #E4EAF0;
     margin: 8px 0;
+=======
+.aic-activities-page .aic-footer {
+    background: var(--navy-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.aic-activities-page .aic-footer img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    background: var(--white);
+    border-radius: 50%;
+}
+
+.aic-activities-page .aic-footer h2,
+.aic-activities-page .aic-motto {
+    color: var(--warm-gold);
+}
+
+.aic-activities-page .aic-motto {
+    font-weight: bold;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .aic-activities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .aic-key-staff-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .aic-activities-page .menu-toggle {
+        display: block;
+    }
+
+    .aic-activities-page .aic-navigation {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .aic-activities-page .aic-navigation.active {
+        display: flex;
+    }
+
+    .aic-activities-grid,
+    .aic-key-staff-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aic-activities-hero h1 {
+        font-size: 34px;
+    }
+}
+/* ==========================================
+   AIC RANGWE OFFICIAL COLOUR PALETTE
+========================================== */
+
+:root {
+    --navy-blue: #17365D;
+    --forest-green: #2E7D32;
+    --warm-gold: #E6B84A;
+    --white: #FFFFFF;
+    --light-grey:#F4F6F8;
+    --dark-gray: #333333;
+}
+
+/* ==========================================
+   ACTIVITIES PAGE
+========================================== */
+
+.aic-activities-page {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--light-gray);
+    color: var(--dark-gray);
+}
+
+.aic-activities-page * {
+    box-sizing: border-box;
+}
+
+/* HEADER */
+
+.aic-activities-page .aic-header {
+    background: var(--navy-blue);
+    color: var(--white);
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.aic-activities-page .aic-logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    background: var(--white);
+    border-radius: 50%;
+}
+
+.aic-activities-page .aic-brand h2 {
+    color: var(--warm-gold);
+    margin: 0;
+}
+
+.aic-activities-page .aic-brand p {
+    margin: 5px 0 0;
+    font-size: 13px;
+}
+
+.aic-activities-page .aic-navigation {
+    display: flex;
+    gap: 22px;
+}
+
+.aic-activities-page .aic-navigation a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.aic-activities-page .aic-navigation a:hover,
+.aic-activities-page .aic-navigation a.active {
+    color: var(--warm-gold);
+}
+
+.aic-activities-page .menu-toggle {
+    display: none;
+    background: var(--warm-gold);
+    color: var(--navy-blue);
+    border: none;
+    padding: 10px 14px;
+    font-size: 22px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.aic-activities-hero {
+    min-height: 340px;
+    background: var(--navy-blue);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.aic-activities-hero span {
+    color: var(--warm-gold);
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.aic-activities-hero h1 {
+    font-size: 46px;
+    margin: 18px 0;
+}
+
+.aic-activities-hero p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* INTRODUCTION */
+
+.aic-activities-intro {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    padding: 50px 20px 25px;
+}
+
+.aic-activities-intro h2 {
+    color: var(--navy-blue);
+    font-size: 30px;
+}
+
+.aic-activities-intro p {
+    color: var(--dark-gray);
+    line-height: 1.8;
+}
+
+/* ACTIVITIES GRID */
+
+.aic-activities-section {
+    padding: 30px 6% 65px;
+}
+
+.aic-activities-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* ACTIVITY CARDS */
+
+.aic-activity-card {
+    background: var(--white);
+    padding: 30px 25px;
+    text-align: center;
+    border-radius: 15px;
+    border-bottom: 5px solid var(--forest-green);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.aic-activity-card:hover {
+    transform: translateY(-7px);
+    border-bottom-color: var(--warm-gold);
+}
+
+.aic-activity-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--light-gray);
+    border: 2px solid var(--warm-gold);
+    border-radius: 50%;
+    font-size: 36px;
+}
+
+.aic-activity-card h3 {
+    color: var(--navy-blue);
+    font-size: 20px;
+}
+
+.aic-activity-card p {
+    color: var(--dark-gray);
+    line-height: 1.7;
+}
+
+/* ==========================================
+   KEY STAFF SECTION
+========================================== */
+
+.aic-key-staff {
+    background: var(--light-gray);
+    padding: 60px 6%;
+}
+
+.aic-key-staff-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.aic-key-staff-heading span {
+    color: var(--forest-green);
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.aic-key-staff-heading h2 {
+    color: var(--navy-blue);
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.aic-key-staff-heading p {
+    color: var(--dark-gray);
+    line-height: 1.7;
+}
+
+.aic-key-staff-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.aic-key-staff-card {
+    background: var(--white);
+    padding: 25px 18px;
+    text-align: center;
+    border-radius: 14px;
+    border-top: 5px solid var(--forest-green);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s ease;
+}
+
+.aic-key-staff-card:hover {
+    transform: translateY(-6px);
+    border-top-color: var(--warm-gold);
+}
+
+.aic-key-staff-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 15px;
+    background: var(--warm-gold);
+    color: var(--navy-blue);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.aic-key-staff-card h3 {
+    color: var(--navy-blue);
+    font-size: 18px;
+}
+
+.aic-key-staff-card p {
+    color: var(--dark-gray);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* CLOSING MESSAGE */
+
+.aic-activities-message {
+    background: var(--warm-gold);
+    color: var(--navy-blue);
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.aic-activities-message h2 {
+    color: var(--navy-blue);
+}
+
+.aic-activities-message p {
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.aic-activities-page .aic-footer {
+    background: var(--navy-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.aic-activities-page .aic-footer img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    background: var(--white);
+    border-radius: 50%;
+}
+
+.aic-activities-page .aic-footer h2,
+.aic-activities-page .aic-motto {
+    color: var(--warm-gold);
+}
+
+.aic-activities-page .aic-motto {
+    font-weight: bold;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .aic-activities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .aic-key-staff-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .aic-activities-page .menu-toggle {
+        display: block;
+    }
+
+    .aic-activities-page .aic-navigation {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .aic-activities-page .aic-navigation.active {
+        display: flex;
+    }
+
+    .aic-activities-grid,
+    .aic-key-staff-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aic-activities-hero h1 {
+        font-size: 34px;
+    }
+=======
+        :root {
+            --navy: #17365D;
+            --green: #2E7D32;
+            --gold: #E6B84A;
+            --white: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f7f5;
+            color: #263238;
+            line-height: 1.7;
+            transition: .3s;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        /* HEADER */
+        .header {
+            background: var(--navy);
+            padding: 17px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: 800;
+            color: white;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        .theme-toggle {
+            background: var(--gold);
+            color: var(--navy);
+            border: none;
+            border-radius: 30px;
+            padding: 10px 18px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 430px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 65px 20px;
+            background: linear-gradient(
+                120deg,
+                rgba(23,54,93,.96),
+                rgba(46,125,50,.88)
+            );
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .eyebrow,
+        .section-heading span,
+        .cta span {
+            color: var(--gold);
+            font-weight: bold;
+            letter-spacing: 2px;
+            font-size: 13px;
+        }
+
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 52px);
+            line-height: 1.2;
+            margin: 20px 0;
+        }
+
+        .hero h1 span {
+            color: var(--gold);
+        }
+
+        .hero-slogan {
+            font-size: 19px;
+            margin-bottom: 30px;
+        }
+
+        .hero-btn {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--navy);
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        /* SECTIONS */
+        .section {
+            padding: 65px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-heading span {
+            color: var(--green);
+        }
+
+        .section-heading h2 {
+            color: var(--navy);
+            font-size: 32px;
+            margin-top: 8px;
+        }
+
+        .section-heading p {
+            max-width: 650px;
+            margin: 10px auto;
+        }
+
+        /* INTRODUCTION */
+        .intro-card,
+        .history-card,
+        .livelihood-intro {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,.06);
+        }
+
+        .intro-card {
+            display: flex;
+            gap: 25px;
+            border-left: 5px solid var(--green);
+        }
+
+        .intro-icon {
+            font-size: 45px;
+        }
+
+        .intro-card p,
+        .history-card p,
+        .livelihood-intro p {
+            margin-bottom: 12px;
+        }
+
+        /* HISTORY */
+        .history-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+        }
+
+        .history-year {
+            background: var(--navy);
+            color: var(--gold);
+            font-size: 28px;
+            font-weight: bold;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .history-card h3 {
+            color: var(--green);
+            margin-bottom: 12px;
+        }
+
+        .location {
+            color: var(--green);
+            font-weight: bold;
+        }
+
+        /* CARDS */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .info-card {
+            background: white;
+            padding: 27px 20px;
+            border-radius: 14px;
+            border-bottom: 4px solid var(--green);
+            box-shadow: 0 5px 20px rgba(0,0,0,.05);
+            transition: .3s;
+        }
+
+        .info-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card-icon {
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        .info-card h3 {
+            color: var(--navy);
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        /* LIVELIHOOD */
+        .focus-heading {
+            text-align: center;
+            margin: 40px 0 25px;
+        }
+
+        .focus-heading h3 {
+            color: var(--green);
+            font-size: 25px;
+            margin-bottom: 10px;
+        }
+
+        .focus-heading p {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .livelihood-grid .info-card {
+            border-bottom-color: var(--gold);
+        }
+
+        /* MISSION AND VISION */
+        .purpose-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .purpose-card {
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            color: white;
+        }
+
+        .purpose-card h3 {
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .mission {
+            background: var(--navy);
+        }
+
+        .vision {
+            background: var(--green);
+        }
+
+        /* CTA */
+        .cta {
+            background: var(--navy);
+            color: white;
+            padding: 60px 25px;
+            border-radius: 18px;
+            text-align: center;
+            margin: 35px auto 70px;
+        }
+
+        .cta h2 {
+            color: var(--gold);
+            font-size: 32px;
+            margin: 12px 0;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #102944;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        .footer h3 {
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255,255,255,.2);
+            margin-top: 20px;
+            padding-top: 15px;
+            font-size: 14px;
+        }
+
+        /* DARK MODE */
+        body.dark-mode {
+            background: #101820;
+            color: #e4e9ed;
+        }
+
+        .dark-mode .section-heading h2,
+        .dark-mode .info-card h3 {
+            color: #f1c75b;
+        }
+
+        .dark-mode .intro-card,
+        .dark-mode .history-card,
+        .dark-mode .livelihood-intro,
+        .dark-mode .info-card {
+            background: #1c2935;
+            color: #e4e9ed;
+            box-shadow: 0 5px 20px rgba(0,0,0,.2);
+        }
+
+        .dark-mode .history-card h3,
+        .dark-mode .focus-heading h3 {
+            color: #75c77a;
+        }
+
+        .dark-mode .section-heading span {
+            color: #f1c75b;
+        }
+
+        .dark-mode .community-section {
+            background: #15212c;
+        }
+
+        .dark-mode .cta {
+            background: #22364a;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .cards-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 92%;
+            }
+
+            .hero {
+                min-height: 380px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .section {
+                padding: 45px 0;
+            }
+
+            .section-heading h2 {
+                font-size: 25px;
+            }
+
+            .intro-card,
+            .history-card {
+                flex-direction: column;
+                padding: 25px;
+            }
+
+            .cards-grid,
+            .purpose-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta h2 {
+                font-size: 25px;
+            }
+
+            .logo {
+                font-size: 18px;
+            }
+
+            .theme-toggle {
+                padding: 9px 12px;
+                font-size: 12px;
+            }
+        }
+
+/* MISSION AND VISION */
+
+.purpose-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 55px;
+}
+
+.purpose-card {
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    transition: 0.3s;
+}
+
+.purpose-card:hover {
+    transform: translateY(-5px);
+}
+
+.purpose-card h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.mission {
+    background: #17365D;
+}
+
+.vision {
+    background: #2E7D32;
+}
+
+/* CORE VALUES */
+
+.core-values {
+    margin-top: 30px;
+}
+
+.values-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.values-heading span {
+    color: #2E7D32;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.values-heading h3 {
+    color: #17365D;
+    font-size: 28px;
+    margin-top: 8px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.value-card {
+    background: white;
+    padding: 25px 15px;
+    border-radius: 14px;
+    text-align: center;
+    border-bottom: 4px solid #E6B84A;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.value-card:hover {
+    transform: translateY(-7px);
+    border-bottom-color: #2E7D32;
+}
+
+.value-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f5ef;
+    border-radius: 50%;
+    font-size: 30px;
+}
+
+.value-card h4 {
+    color: #17365D;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.value-card p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* DARK MODE */
+
+.dark-mode .values-heading h3 {
+    color: #f1c75b;
+}
+
+.dark-mode .values-heading span {
+    color: #75c77a;
+}
+
+.dark-mode .value-card {
+    background: #1c2935;
+    color: #e4e9ed;
+}
+
+.dark-mode .value-card h4 {
+    color: #f1c75b;
+}
+
+.dark-mode .value-icon {
+    background: #293b49;
+>>>>>>> 4c2a6ceafda07dd3755448ef3713230bf0211e79
 }
 
 /* RESPONSIVE DESIGN */
 
+<<<<<<< HEAD
 @media (max-width: 900px) {
     .adventures-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -1868,10 +3766,16 @@ footer p {
 
     .adventure-hero h1 {
         font-size: 38px;
+=======
+@media (max-width: 1000px) {
+    .values-grid {
+        grid-template-columns: repeat(3, 1fr);
+>>>>>>> 4c2a6ceafda07dd3755448ef3713230bf0211e79
     }
 }
 
 @media (max-width: 600px) {
+<<<<<<< HEAD
     header {
         flex-direction: column;
         gap: 15px;
@@ -1903,3 +3807,144 @@ footer p {
         font-size: 25px;
     }
 }
+=======
+    .purpose-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .purpose-card {
+        padding: 30px 20px;
+    }
+}
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode section,
+body.dark-mode .about-card,
+body.dark-mode .mission-card,
+body.dark-mode .vision-card,
+body.dark-mode .value-card {
+    background-color: #1e1e1e;
+    color: #ffffff;
+}
+
+.theme-toggle {
+    background: #E6B84A;
+    color: #17365D;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+/* DARK MODE */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode .header,
+body.dark-mode .intro-card,
+body.dark-mode .history-card,
+body.dark-mode .info-card,
+body.dark-mode .director-card,
+body.dark-mode .purpose-card,
+body.dark-mode .value-card {
+    background-color: #1e293b;
+    color: #ffffff;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode p {
+    color: inherit;
+}
+
+body.dark-mode .section-heading h2 {
+    color: #E6B84A;
+}
+
+body.dark-mode .theme-toggle {
+    background-color: #E6B84A;
+    color: #17365D;
+}
+
+body {
+    background-color: #ffffff;
+    color: #17365D;
+    transition: 0.3s ease;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+>>>>>>> 3b5463695891b2affd69bcfc4ee1e041595cd250
+}
+
+body.dark-mode header,
+body.dark-mode section,
+body.dark-mode footer,
+body.dark-mode .about-card,
+body.dark-mode .mission-card,
+body.dark-mode .vision-card,
+body.dark-mode .value-card {
+    background-color: #1e1e1e;
+    color: #ffffff;
+}
+
+.theme-toggle {
+    background-color: #E6B84A;
+    color: #17365D;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* DARK MODE */
+body.dark-mode {
+    background: #121212 !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode .header,
+body.dark-mode .section,
+body.dark-mode .intro-card,
+body.dark-mode .history-card,
+body.dark-mode .info-card,
+body.dark-mode .director-card,
+body.dark-mode .purpose-card,
+body.dark-mode .value-card,
+body.dark-mode .livelihood-intro,
+body.dark-mode .focus-heading {
+    background: #222222 !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode p,
+body.dark-mode span {
+    color: #ffffff;
+}
+
+body.dark-mode .theme-toggle {
+    background: #E6B84A;
+    color: #17365D;
+    cursor: pointer;
+}
+
+</style>
+>>>>>>> 4c2a6ceafda07dd3755448ef3713230bf0211e79

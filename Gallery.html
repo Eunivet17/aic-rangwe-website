@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photos & Media | KE271 AIC Rangwe CDC</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --navy-blue: #17365D;
+            --forest-green: #2E8D32;
+            --warm-gold: #E6B84A;
+            --section-grey: #E4E6E8;
+            --dark-grey: #333333;
+            --surface: #ffffff;
+            --border-color: #d5d8dc;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Open Sans', sans-serif; background-color: #ffffff; color: var(--dark-grey); line-height: 1.6; }
+        h1, h2, h3, .brand-name, .filter-btn { font-family: 'Poppins', sans-serif; }
+        .top-bar { background-color: var(--navy-blue); color: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+        .brand-name { font-size: 1.15rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; }
+        .page-badge { background: rgba(255,255,255,0.12); color: var(--warm-gold); border: 1px solid var(--warm-gold); padding: 0.3rem 0.9rem; border-radius: 20px; font-weight: 600; font-size: 0.85rem; }
+        
+                .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.45)), url('https://i.postimg.cc/fWGfsrPC/WIN-20261216-13-24-20-Pro.jpg') center bottom/cover no-repeat;
+            background-color: var(--navy-blue);
+            color: #ffffff;
+            text-align: center;
+            padding: 8.5rem 1.5rem 6rem;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+        }
+
+        .hero h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 0.85rem; }
+        .hero p { max-width: 680px; margin: 0 auto; font-size: 1.05rem; color: #f3f4f6; }
+        .container { max-width: 1240px; margin: 0 auto; padding: 3rem 1.5rem 4.5rem; }
+        .section-header { text-align: center; margin-bottom: 1.5rem; }
+        .section-header h2 { color: var(--navy-blue); font-size: 2rem; font-weight: 700; }
+        .safeguarding-banner { max-width: 860px; margin: 0 auto 2rem; background: var(--section-grey); border-left: 5px solid var(--forest-green); color: var(--dark-grey); padding: 0.95rem 1.3rem; border-radius: 6px; font-size: 0.92rem; }
+        .safeguarding-banner strong { color: var(--navy-blue); }
+        .filter-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.65rem; margin-bottom: 2.25rem; }
+        .filter-btn { background: var(--surface); border: 2px solid var(--forest-green); color: var(--forest-green); padding: 0.5rem 1.25rem; border-radius: 999px; font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: 0.2s; }
+        .filter-btn:hover { background-color: rgba(46, 141, 50, 0.1); }
+        .filter-btn.active { background-color: var(--forest-green); border-color: var(--forest-green); color: #fff; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1.4rem; }
+        .photo-card { background: var(--surface); border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color); box-shadow: 0 4px 12px rgba(0,0,0,0.05); transition: 0.25s; cursor: pointer; }
+        .photo-card:hover { transform: translateY(-4px); border-color: var(--warm-gold); box-shadow: 0 10px 20px rgba(23,54,93,0.12); }
+        .photo-card.hidden { display: none; }
+        .img-box { width: 100%; height: 210px; background-color: var(--section-grey); border-bottom: 1px solid var(--border-color); overflow: hidden; }
+        .photo-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .card-body { padding: 1.05rem 1.15rem; }
+        .card-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #fff; background: var(--forest-green); padding: 0.2rem 0.6rem; border-radius: 4px; margin-bottom: 0.4rem; }
+        .card-body h3 { font-size: 1.02rem; font-weight: 700; color: var(--navy-blue); margin-bottom: 0.25rem; }
+        .card-body p { font-size: 0.88rem; color: var(--dark-grey); }
+        .lightbox { display: none; position: fixed; inset: 0; background: rgba(23,54,93,0.94); z-index: 1000; justify-content: center; align-items: center; padding: 1.5rem; }
+        .lightbox.open { display: flex; }
+        .lightbox-inner { max-width: 900px; width: 100%; text-align: center; color: #fff; }
+        .lightbox-inner img { max-width: 100%; max-height: 75vh; border-radius: 10px; border: 3px solid var(--warm-gold); margin-bottom: 1rem; }
+        .close-btn { position: absolute; top: 1.25rem; right: 1.75rem; background: none; border: none; color: var(--warm-gold); font-size: 2.5rem; cursor: pointer; }
+        footer { background-color: var(--navy-blue); color: #fff; text-align: center; padding: 1.5rem; font-size: 0.88rem; border-top: 4px solid var(--warm-gold); }
+    </style>
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="brand-name">KE271 AIC RANGWE CDC</div>
+        <div class="page-badge">Photos &amp; Media</div>
+    </header>
+
+    <section class="hero">
+        <h1>Moments That Tell Our Story</h1>
+        <p>Every image reflects hope, growth, and transformation as children and families walk their journey of holistic development at KE271 AIC Rangwe CDC.</p>
+    </section>
+
+    <main class="container">
+        <div class="section-header"><h2>Life at Rangwe CDC</h2></div>
+
+        <div class="safeguarding-banner">
+            <strong>Child Protection &amp; Media Policy:</strong> All photographs featuring children and youth are shared strictly with signed parental/guardian consent, appropriate attire, and zero identifying personal information.
+        </div>
+
+        <div class="filter-bar">
+            <button type="button" class="filter-btn active" data-filter="all">All Media</button>
+            <button type="button" class="filter-btn" data-filter="buildings">Church &amp; Centre</button>
+            <button type="button" class="filter-btn" data-filter="activities">Youth Activities</button>
+            <button type="button" class="filter-btn" data-filter="stem">STEM &amp; Coding</button>
+            <button type="button" class="filter-btn" data-filter="community">Community Events</button>
+            <button type="button" class="filter-btn" data-filter="leadership">Leadership &amp; Staff</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <article class="photo-card" data-category="buildings"><div class="img-box"><img src=""></div><div class="card-body"><span class="card-tag">Church &amp; Centre</span><h3>AIC Rangwe Church Sanctuary</h3><p>Main church sanctuary serving KE271 CDC.</p></div></article>
+            <article class="photo-card" data-category="buildings"><div class="img-box"><img src=""></div><div class="card-body"><span class="card-tag">Church &amp; Centre</span><h3>CDC Learning Classrooms</h3><p>Dedicated study rooms for weekend sessions.</p></div></article>
+            <article class="photo-card" data-category="buildings"><div class="img-box"><img src=""></div><div class="card-body"><span class="card-tag">Church &amp; Centre</span><h3>Centre Compound &amp; Grounds</h3><p>Open compound for recreation and assemblies.</p></div></article>
+            <article class="photo-card" data-category="buildings"><div class="img-box"><img src=""></div><div class="card-body"><span class="card-tag">Church &amp; Centre</span><h3>Resource &amp; Library Corner</h3><p>Books and study materials for registered youth.</p></div></article>
+            <article class="photo-card" data-category="buildings"><div class="img-box"><img src=""></div><div class="card-body"><span class="card-tag">Church &amp; Centre</span><h3>Administration &amp; Care Office</h3><p>Project coordination and family support office.</p></div></article>
+
+            <article class="photo-card" data-category="activities"><div class="img-box"><img src=""></div><div class="card-body"><span class="card-tag">Youth Activities</span><h3>Saturday Mentorship Session</h3><p>Guided peer discussions and life skills.</p></div></article>
+            <article class="photo-card" data-category="activities"><div class="img-box"><img src=""></div><div class="card-body"><span class="card-tag">Youth Activities</span><h3>Outdoor Team Sports</h3><p>Promoting fitness, teamwork, and recreation.</p></div></article>
+            <article class="photo-card" data-category="activities"><div class="img-box"><img src=""></div><div class="card-body"><span class="card-tag">Youth Activities</span><h3>Music, Choir &amp; Creative Arts</h3><p>Creative expression through song and drama.</p></div></article>
+            <article class="photo-card" data-category="activities"><div class="img-box"><img src=""></div><div class="card-body"><span class="card-tag">Youth Activities</span><h3>Group Study &amp; Homework Club</h3><p>Academic support led by volunteer tutors.</p></div></article>
+            <article class="photo-card" data-category="activities"><div class="img-box"><img src=""></div><div class="card-body"><span class="card-tag">Youth Activities</span><h3>Life Skills Workshop</h3><p>Leadership and personal development training.</p></div></article>
+
+            <article class="photo-card" data-category="stem"><div class="img-box"><img src="https://postimg.cc"></div><div class="card-body"><span class="card-tag">STEM &amp; Coding</span><h3>Computer Literacy Basics</h3><p>Foundational typing and software skills.</p></div></article>
