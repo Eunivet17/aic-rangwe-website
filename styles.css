@@ -1,0 +1,1905 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fc;
+    color: #26334a;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+    min-height: 85px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    border-bottom: 3px solid #e5eaf5;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #173c80;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.logo-placeholder {
+    background: #173c80;
+    color: white;
+    padding: 9px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #27354c;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #ed8b24;
+}
+
+.menu-toggle {
+    display: none;
+    background: #173c80;
+    color: white;
+    border: none;
+    padding: 9px 13px;
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* WELCOME SECTION */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    padding: 40px 5%;
+    background: #e8efff;
+}
+
+.hero-text h1 {
+    color: #173c80;
+    font-size: clamp(27px, 3vw, 40px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    color: #46546a;
+    max-width: 550px;
+}
+
+.hero-placeholder {
+    min-height: 190px;
+    border: 3px dashed #829ac5;
+    border-radius: 12px;
+    background: #d7e3fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #173c80;
+    font-weight: bold;
+}
+
+/* ABOUT AND LEARNING */
+.about-learning {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 35px 5%;
+    background: white;
+    align-items: center;
+}
+
+.about-box h2,
+.learning-box h2 {
+    color: #173c80;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.heading-line {
+    width: 140px;
+    height: 4px;
+    background: #f0a12e;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.about-box p {
+    margin-bottom: 12px;
+    color: #596579;
+}
+
+.learning-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.learning-card {
+    text-align: center;
+    padding: 10px 5px;
+    border-radius: 9px;
+}
+
+.learning-card h3 {
+    font-size: 13px;
+    margin-top: 8px;
+    color: #26334a;
+}
+
+.coding {
+    background: #e3efff;
+}
+
+.robotics {
+    background: #ffeacb;
+}
+
+.web {
+    background: #e4f5e8;
+}
+
+.digital {
+    background: #f3e6ff;
+}
+
+.card-placeholder {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.65);
+    border: 2px dashed #9aabc5;
+    border-radius: 8px;
+    color: #526783;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* SECTION HEADINGS */
+.activities-section,
+.projects-section {
+    padding: 35px 5%;
+    text-align: center;
+}
+
+.activities-section h2,
+.projects-section h2 {
+    color: #173c80;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+/* LEARNING ACTIVITIES */
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.activity-card {
+    padding: 12px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.activity-card:hover,
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.activity-card .card-placeholder {
+    min-height: 110px;
+}
+
+.activity-card h3 {
+    margin-top: 12px;
+    color: #26334a;
+}
+
+.activity-one {
+    background: #e1edff;
+}
+
+.activity-two {
+    background: #fff0d8;
+}
+
+.activity-three {
+    background: #e1f4e8;
+}
+
+/* CREATIVE PROJECTS */
+.projects-section {
+    background: white;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    padding: 12px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project-card .card-placeholder {
+    min-height: 130px;
+}
+
+.project-card h3 {
+    margin-top: 12px;
+    color: #26334a;
+}
+
+.project-one {
+    background: #e5eaff;
+}
+
+.project-two {
+    background: #fff0d8;
+}
+
+.project-three {
+    background: #f3e5ff;
+}
+
+/* JOIN SECTION */
+.join-section {
+    text-align: center;
+    padding: 35px 15px;
+    background: #173c80;
+    color: white;
+}
+
+.join-section h2 {
+    margin-bottom: 18px;
+    font-size: 27px;
+}
+
+.join-button {
+    background: #f3a52e;
+    color: #173c80;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 32px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.join-button:hover {
+    background: white;
+    transform: scale(1.04);
+}
+
+#joinMessage {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+.footer {
+    background: #102b59;
+    color: white;
+    text-align: center;
+    padding: 25px 5%;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.social-links a {
+    text-decoration: none;
+    background: white;
+    color: #173c80;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 18px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #f3a52e;
+}
+
+.footer p {
+    font-size: 13px;
+    color: #d4def0;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .navbar.show {
+        display: flex;
+    }
+
+    .hero,
+    .about-learning {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .activity-grid,
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 30px 5%;
+    }
+}
+
+@media (max-width: 400px) {
+    .logo {
+        font-size: 15px;
+    }
+
+    .footer-links {
+        gap: 12px;
+    }
+}
+
+/* =================================
+   KIDSCODELAB CORNER
+   AIC WEBSITE DESIGN COLOUR THEME
+================================= */
+
+:root {
+    --navy: #17365D;
+    --green: #2E7D32;
+    --gold: #F6B84A;
+    --white: #FFFFFF;
+    --light-grey: #F4F6F8;
+    --dark-grey: #333333;
+}
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--white);
+    color: var(--dark-grey);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* HEADER */
+header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+header h1 {
+    color: var(--gold);
+    font-size: 26px;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--white);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(
+        120deg,
+        var(--navy),
+        var(--green)
+    );
+    color: var(--white);
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    margin-bottom: 18px;
+    color: var(--white);
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+/* BUTTONS */
+button,
+.btn,
+.button {
+    display: inline-block;
+    background: var(--green);
+    color: var(--white);
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover,
+.btn:hover,
+.button:hover {
+    background: var(--gold);
+    color: var(--navy);
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 55px 7%;
+}
+
+section:nth-of-type(even) {
+    background: var(--light-grey);
+}
+
+section h2 {
+    color: var(--navy);
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+section p {
+    color: var(--dark-grey);
+}
+
+/* CARDS */
+.cards,
+.card-container,
+.activities-container,
+.project-container,
+.learning-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card,
+.activity-card,
+.project-card,
+.learning-card {
+    background: var(--white);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(23,54,93,0.10);
+    border-bottom: 4px solid var(--green);
+    transition: 0.3s;
+}
+
+.card:hover,
+.activity-card:hover,
+.project-card:hover,
+.learning-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(23,54,93,0.18);
+}
+
+.card img,
+.activity-card img,
+.project-card img,
+.learning-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3,
+.activity-card h3,
+.project-card h3,
+.learning-card h3 {
+    color: var(--navy);
+    padding: 15px 18px 5px;
+}
+
+.card p,
+.activity-card p,
+.project-card p,
+.learning-card p {
+    padding: 5px 18px 20px;
+}
+
+/* CONTENT CONTAINERS */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HIGHLIGHT BOXES */
+.highlight {
+    background: #FFF8E8;
+    border-left: 5px solid var(--gold);
+    padding: 22px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+/* FORMS */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #CCCCCC;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid var(--green);
+    border-color: var(--green);
+}
+
+/* FOOTER */
+footer {
+    background: var(--navy);
+    color: var(--white);
+    padding: 35px 7%;
+    text-align: center;
+}
+
+footer h2,
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: var(--white);
+}
+
+footer a:hover {
+    color: var(--gold);
+}
+
+/* SMALL DECORATIVE ELEMENTS */
+span.highlight-text {
+    color: var(--green);
+    font-weight: bold;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background: var(--gold);
+    margin: 25px 0;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 5%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    .cards,
+    .card-container,
+    .activities-container,
+    .project-container,
+    .learning-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* =========================================
+   KIDSCODELAB CORNER
+   AIC OFFICIAL COLOUR AND FONT THEME
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #17365D;
+    --green: #2E7D32;
+    --gold: #F6B84A;
+    --white: #FFFFFF;
+    --light-grey: #F4F6F8;
+    --dark-grey: #333333;
+}
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background: var(--white);
+    color: var(--dark-grey);
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--navy);
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================================
+   HEADER AND NAVIGATION
+========================================= */
+
+.header {
+    background: var(--navy);
+    min-height: 85px;
+    padding: 15px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.logo-box {
+    color: var(--gold);
+    border: 2px solid var(--gold);
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navbar a {
+    color: var(--white);
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: var(--green);
+    color: var(--white);
+    border: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* =========================================
+   WELCOME SECTION
+========================================= */
+
+.welcome {
+    background: linear-gradient(120deg, var(--navy), var(--green));
+    color: var(--white);
+    padding: 85px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    min-height: 380px;
+}
+
+.welcome-text {
+    flex: 1;
+}
+
+.welcome-text h1 {
+    color: var(--white);
+    font-size: clamp(30px, 4vw, 45px);
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.welcome-text p {
+    color: var(--white);
+    font-size: 17px;
+    max-width: 650px;
+}
+
+.welcome-image {
+    flex: 1;
+    min-height: 240px;
+    background: var(--light-grey);
+    border: 4px solid var(--gold);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--navy);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* =========================================
+   ABOUT AND LEARNING SECTION
+========================================= */
+
+.about-learning {
+    background: var(--light-grey);
+    padding: 70px 7%;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 45px;
+}
+
+.about,
+.learning {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 14px;
+    border-bottom: 5px solid var(--green);
+    box-shadow: 0 5px 18px rgba(23,54,93,0.08);
+}
+
+.about h2,
+.learning h2 {
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.about p {
+    font-size: 15px;
+}
+
+/* LEARNING ITEMS */
+
+.learning-items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.learning-item {
+    padding: 18px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.3s;
+}
+
+.learning-item:hover {
+    transform: translateY(-5px);
+}
+
+.learning-item p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.small-box {
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    background: var(--navy);
+    color: var(--gold);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
+
+.coding {
+    background: #E6F1E6;
+}
+
+.robotics {
+    background: #FFF4D9;
+}
+
+.web {
+    background: #E7EDF5;
+}
+
+.digital {
+    background: #FCE9E9;
+}
+
+/* =========================================
+   LEARNING ACTIVITIES
+========================================= */
+
+.activities {
+    background: var(--white);
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.activities h2,
+.projects h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.activity-items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.activity-card {
+    background: var(--light-grey);
+    padding: 15px;
+    border-radius: 14px;
+    border-bottom: 5px solid var(--green);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-7px);
+}
+
+.activity-box {
+    min-height: 170px;
+    background: var(--navy);
+    color: var(--gold);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.activity-card h3 {
+    margin-top: 18px;
+    font-size: 19px;
+}
+
+/* =========================================
+   CREATIVE PROJECTS
+========================================= */
+
+.projects {
+    background: var(--light-grey);
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.project-items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: var(--white);
+    padding: 15px;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    border-bottom: 5px solid var(--gold);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+}
+
+.project-box {
+    min-height: 190px;
+    background: var(--navy);
+    color: var(--gold);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+/* =========================================
+   JOIN SECTION
+========================================= */
+
+.join-section {
+    background: var(--green);
+    color: var(--white);
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.join-section h2 {
+    color: var(--white);
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.join-button {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 14px 35px;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.join-button:hover {
+    background: var(--white);
+    transform: translateY(-4px);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    background: var(--navy);
+    padding: 40px 7%;
+    text-align: center;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.social-icons a {
+    width: 42px;
+    height: 42px;
+    background: var(--green);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: var(--gold);
+    color: var(--navy);
+    transform: translateY(-4px);
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-links a {
+    color: var(--white);
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 15px 0;
+    }
+
+    .navbar.show {
+        display: flex;
+    }
+
+    .welcome {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .welcome-image {
+        width: 100%;
+        min-height: 190px;
+    }
+
+    .about-learning {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-items,
+    .project-items {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-items {
+        grid-template-columns: 1fr;
+    }
+
+    .activities,
+    .projects {
+        padding: 50px 6%;
+    }
+}
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap');
+
+/* OFFICIAL COLOUR PALETTE */
+:root {
+    --navy-blue: #12366B;
+    --dark-grey: #444444;
+    --white: #FFFFFF;
+    --forest-green: #228B22;
+    --light-purple: #F1E8FF;
+    --yellow: #FFD84D;
+    --blue: #2878D0;
+    --pink: #F48DBB;
+    --purple: #8052C7;
+}
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--light-purple);
+    font-family: 'Open Sans', sans-serif;
+    color: var(--dark-grey);
+    overflow-x: hidden;
+}
+
+/* TOP BAR */
+.topbar {
+    background: var(--navy-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 13px;
+    font-weight: 600;
+}
+
+/* HEADER */
+header {
+    background: var(--navy-blue);
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    box-shadow: 0 5px 20px rgba(18,54,107,0.15);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 21px;
+}
+
+.compassion-logo {
+    width: 65px;
+    height: 55px;
+    object-fit: contain;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--yellow);
+    transform: translateY(-2px);
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 75px 8%;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 280px;
+}
+
+.tag {
+    display: inline-block;
+    background: #DDF2DF;
+    color: var(--forest-green);
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 9px 17px;
+    border-radius: 30px;
+}
+
+.hero h1 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--navy-blue);
+    font-size: clamp(36px, 5vw, 54px);
+    line-height: 1.2;
+    margin: 23px 0;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--forest-green);
+}
+
+.hero p {
+    color: var(--dark-grey);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 18px 35px rgba(18,54,107,0.18);
+    transition: 0.4s;
+}
+
+.hero-image img:hover {
+    transform: scale(1.02);
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background: var(--navy-blue);
+    color: var(--white);
+    padding: 14px 25px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 10px 8px 0 0;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--forest-green);
+    transform: translateY(-4px);
+}
+
+.btn-light {
+    background: var(--forest-green);
+    color: var(--white);
+}
+
+/* LESSON SECTION */
+.section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--navy-blue);
+    font-size: 36px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.section-title p {
+    color: var(--dark-grey);
+    font-size: 16px;
+}
+
+/* LESSON CARDS */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: var(--white);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(18,54,107,0.10);
+    transition: 0.35s ease;
+}
+
+.card:nth-child(1) {
+    border-bottom: 6px solid var(--yellow);
+}
+
+.card:nth-child(2) {
+    border-bottom: 6px solid var(--pink);
+}
+
+.card:nth-child(3) {
+    border-bottom: 6px solid var(--blue);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 35px rgba(18,54,107,0.17);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.04);
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--navy-blue);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: var(--dark-grey);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* BANNER */
+.banner {
+    background: linear-gradient(135deg, var(--navy-blue), var(--purple));
+    color: var(--white);
+    text-align: center;
+    padding: 60px 25px;
+    margin: 35px 6%;
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(18,54,107,0.18);
+}
+
+.banner h2 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--white);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    color: var(--white);
+    margin-bottom: 15px;
+}
+
+.banner .btn {
+    background: var(--yellow);
+    color: var(--navy-blue);
+}
+
+/* FOOTER */
+footer {
+    background: var(--navy-blue);
+    color: var(--white);
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+footer h3 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--white);
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: var(--white);
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 40px 6%;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .section-title h2 {
+        font-size: 29px;
+    }
+
+    .banner {
+        margin: 20px 5%;
+        padding: 40px 18px;
+    }
+
+    .banner h2 {
+        font-size: 24px;
+    }
+}
+/* =================================
+   KIDSCODELAB CORNER
+   OFFICIAL WEBSITE THEME
+================================= */
+
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* GLOBAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background: #F3F5F7;
+    color: #263445;
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* TOP BAR */
+
+.topbar {
+    background: #D9A441;
+    color: #142D4E;
+    text-align: center;
+    padding: 11px;
+    font-weight: 700;
+}
+
+/* HEADER */
+
+header {
+    background: #142D4E;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.compassion-logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #D9A441;
+}
+
+/* TAGS */
+
+.tag {
+    display: inline-block;
+    background: #D9A441;
+    color: #142D4E;
+    padding: 7px 17px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: #246B45;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #174C30;
+    transform: translateY(-4px);
+}
+
+/* ADVENTURE HERO */
+
+.adventure-hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 75px 8%;
+    background: linear-gradient(
+        120deg,
+        #FFFFFF,
+        #E8EDF1,
+        #F8F5EC
+    );
+}
+
+.adventure-hero-content {
+    max-width: 750px;
+}
+
+.adventure-hero h1 {
+    font-size: 46px;
+    line-height: 1.3;
+    color: #142D4E;
+    margin-bottom: 20px;
+}
+
+.adventure-hero h1 span {
+    display: block;
+    color: #246B45;
+}
+
+.adventure-hero p {
+    font-size: 17px;
+    color: #536273;
+    max-width: 650px;
+}
+
+/* GENERAL SECTION */
+
+.section {
+    padding: 75px 8%;
+    background: #F3F5F7;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    color: #142D4E;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: #657181;
+}
+
+/* ADVENTURE GRID */
+
+.adventures-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+/* ADVENTURE CARDS */
+
+.adventure-card {
+    background: #FFFFFF;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 7px 22px rgba(20,45,78,0.09);
+    transition: 0.35s;
+    border-bottom: 5px solid #246B45;
+}
+
+.adventure-card:nth-child(2) {
+    border-bottom-color: #D9A441;
+}
+
+.adventure-card:nth-child(3) {
+    border-bottom-color: #246B45;
+}
+
+.adventure-card:nth-child(4) {
+    border-bottom-color: #D9A441;
+}
+
+.adventure-card:nth-child(5) {
+    border-bottom-color: #142D4E;
+}
+
+.adventure-card:nth-child(6) {
+    border-bottom-color: #246B45;
+}
+
+.adventure-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 15px 30px rgba(20,45,78,0.15);
+}
+
+.adventure-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.adventure-card:hover img {
+    transform: scale(1.04);
+}
+
+.adventure-content {
+    padding: 25px;
+}
+
+.adventure-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background: #F8F1DF;
+    border-radius: 12px;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.adventure-content h3 {
+    color: #246B45;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.adventure-content p {
+    color: #657181;
+}
+
+/* INSPIRATION BANNER */
+
+.adventure-banner {
+    text-align: center;
+    padding: 70px 20px;
+    background: #142D4E;
+    color: white;
+}
+
+.adventure-banner h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.adventure-banner p {
+    color: #E4EAF0;
+    margin-bottom: 20px;
+}
+
+.adventure-banner .btn {
+    background: #D9A441;
+    color: #142D4E;
+}
+
+.adventure-banner .btn:hover {
+    background: #C18B27;
+}
+
+/* FOOTER */
+
+footer {
+    background: #142D4E;
+    color: white;
+    text-align: center;
+    padding: 38px 20px;
+    border-top: 4px solid #D9A441;
+}
+
+footer h3 {
+    color: #D9A441;
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #E4EAF0;
+    margin: 8px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .adventures-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .adventure-hero h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .adventures-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .adventure-hero {
+        padding: 55px 7%;
+    }
+
+    .adventure-hero h1 {
+        font-size: 32px;
+    }
+
+    .section-title h2 {
+        font-size: 26px;
+    }
+
+    .adventure-banner h2 {
+        font-size: 25px;
+    }
+}
