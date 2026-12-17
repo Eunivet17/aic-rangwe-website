@@ -1,10 +1,5 @@
 
-/* =====================================
-   AIC RANGWE CYDC WEBSITE
-   COMPLETE STYLESHEET
-===================================== */
-
-/* GENERAL SETTINGS */
+/* GENERAL STYLING */
 * {
     margin: 0;
     padding: 0;
@@ -16,416 +11,151 @@ html {
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: #FFFFFF;
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
     color: #333333;
-    line-height: 1.7;
 }
 
 /* HEADER */
-.site-header {
-    background: #17365D;
-    color: white;
-    padding: 20px 5%;
-}
-
-/* LOGO AND BRAND */
-.brand {
+.header {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    gap: 20px;
-    padding: 10px;
+    padding: 15px 6%;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
-.brand a {
-    display: inline-flex;
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #17365D;
+    font-size: 22px;
+    font-weight: bold;
 }
 
-.site-logo {
-    width: 115px;
-    height: 115px;
+.logo img {
+    width: 60px;
+    height: 60px;
     object-fit: contain;
-    background: white;
-    border-radius: 50%;
-    padding: 5px;
-    transition: 0.3s;
-}
-
-.site-logo:hover {
-    transform: scale(1.05);
-}
-
-.brand-text h1 {
-    font-size: 30px;
-    color: white;
-}
-
-.brand-text p {
-    font-size: 16px;
-}
-
-.brand-text span {
-    color: #FACC15;
-    font-size: 14px;
 }
 
 /* NAVIGATION */
-nav {
-    background: #166534;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    padding: 15px;
-    margin-top: 15px;
-    border-radius: 8px;
-}
-
-nav a {
-    color: white;
+.navbar a {
     text-decoration: none;
-    padding: 10px 18px;
+    color: #17365D;
     font-weight: bold;
-    border-radius: 6px;
-    transition: 0.3s;
+    padding: 10px 15px;
 }
 
-nav a:hover {
-    background: white;
-    color: #166534;
+.navbar a:hover {
+    color: #2E7D32;
 }
 
-/* HERO */
+/* HOMEPAGE / HERO */
 .hero {
-    background:
-        linear-gradient(
-            rgba(20,83,45,0.85),
-            rgba(34,160,107,0.85)
-        ),
-        url("images/community.jpg");
-
-    background-size: cover;
-    background-position: center;
-    color: white;
-    text-align: center;
-    padding: 100px 20px;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 6%;
 }
 
-.hero h2 {
-    font-size: 38px;
-    margin-bottom: 15px;
+/* HERO TEXT */
+.hero-content {
+    flex: 1;
 }
 
-.hero h3 {
-    color: #FACC15;
-    font-size: 26px;
-    margin-bottom: 15px;
+.hero-content h1 {
+    color: #17365D;
+    font-size: 40px;
+    margin-bottom: 20px;
 }
 
-.hero p {
-    font-size: 18px;
-    max-width: 800px;
-    margin: 0 auto 25px;
+.hero-content h2 {
+    color: #2E7D32;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
 }
 
 /* BUTTON */
 .btn {
     display: inline-block;
-    background: #D6A83F;
-    color: #17365D;
+    background-color: #D6A63A;
+    color: #FFFFFF;
+    padding: 14px 25px;
     text-decoration: none;
-    padding: 13px 25px;
-    border-radius: 30px;
+    border-radius: 6px;
     font-weight: bold;
     transition: 0.3s;
 }
 
 .btn:hover {
-    background: white;
-    color: #166534;
+    background-color: #17365D;
     transform: translateY(-3px);
 }
 
-/* GENERAL SECTIONS */
-section {
-    padding: 50px 8%;
-    text-align: center;
+/* MAIN IMAGE */
+.hero-image {
+    flex: 1;
 }
 
-section h2 {
-    color: #17365D;
-    font-size: 30px;
-    margin-bottom: 20px;
-}
-
-section p {
-    max-width: 850px;
-    margin: 12px auto;
-}
-
-/* ABOUT */
-.about {
-    background: white;
-}
-
-/* MISSION */
-.mission {
-    background: #F4F6F8;
-}
-
-/* VISION */
-.vision-mission {
-    background: white;
-}
-
-/* CORE VALUES */
-.core-values {
-    background: #F4F6F8;
-}
-
-.values-container {
-    display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(180px, 1fr));
-    gap: 20px;
-    margin-top: 30px;
-}
-
-.value-card {
-    background: white;
-    padding: 25px 18px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    border-bottom: 4px solid #166534;
-    transition: 0.3s;
-}
-
-.value-card:hover {
-    transform: translateY(-7px);
-}
-
-.value-card h3 {
-    color: #166534;
-    margin-bottom: 12px;
-}
-
-/* ACTIVITIES */
-.activities {
-    background: white;
-}
-
-/* IMAGE GALLERY */
-.gallery {
-    display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-    margin-top: 25px;
-}
-
-.gallery img {
+.hero-image img {
     width: 100%;
-    height: 230px;
+    max-width: 55px;
+    height: 380px;
     object-fit: cover;
     border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
-    transition: 0.3s;
-}
-
-.gallery img:hover {
-    transform: scale(1.04);
-}
-
-/* PROGRAMS */
-.programs {
-    background: #F4F6F8;
-}
-
-.programs-container {
-    display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-}
-
-.program-card {
-    background: white;
-    padding: 30px 20px;
-    border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-    border-top: 4px solid #166534;
-    transition: 0.3s;
-}
-
-.program-card:hover {
-    transform: translateY(-5px);
-}
-
-.program-card h3 {
-    color: #166534;
-    margin-bottom: 10px;
-}
-
-/* QUICK LINKS */
-.quick-links {
-    background: #F4F6F8;
-}
-
-.quick-links a {
-    display: inline-block;
-    color: white;
-    background: #166534;
-    text-decoration: none;
-    padding: 12px 20px;
-    margin: 8px;
-    border-radius: 7px;
-    transition: 0.3s;
-}
-
-.quick-links a:hover {
-    background: #17365D;
-    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
 
 /* FOOTER */
 footer {
-    background: #17365D;
-    color: white;
+    background-color: #17365D;
+    color: #FFFFFF;
     text-align: center;
-    padding: 35px 15px 20px;
+    padding: 22px;
 }
 
-.footer-brand {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-    margin-bottom: 15px;
-}
-
-.footer-brand img {
-    width: 75px;
-    height: 75px;
-    object-fit: contain;
-    background: white;
-    border-radius: 50%;
-    padding: 4px;
-}
-
-.footer-brand h2 {
-    font-size: 22px;
-    color: white;
-}
-
-.footer-links {
-    margin: 25px 0;
-}
-
-.footer-links a {
-    display: inline-block;
-    color: white;
-    text-decoration: none;
-    margin: 8px 12px;
-}
-
-.footer-links a:hover {
-    color: #FACC15;
-}
-
-.copyright {
-    border-top: 1px solid #ffffff40;
-    padding-top: 20px;
-    font-size: 14px;
-}
-
-/* ANIMATIONS */
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.hero h2,
-.hero h3,
-.hero p,
-.hero .btn {
-    animation: fadeIn 1s ease;
-}
-
-/* RESPONSIVE DESIGN */
+/* MOBILE RESPONSIVENESS */
 @media (max-width: 768px) {
-
-    .brand {
-        flex-direction: column;
-        text-align: center;
+    .header {
+        padding: 12px 4%;
     }
 
-    .site-logo {
-        width: 90px;
-        height: 90px;
+    .logo {
+        font-size: 17px;
     }
 
-    .brand-text h1 {
-        font-size: 24px;
-    }
-
-    nav {
-        flex-direction: column;
-    }
-
-    nav a {
-        width: 100%;
-        text-align: center;
+    .logo img {
+        width: 25px;
+        height: 25px;
     }
 
     .hero {
-        padding: 70px 15px;
-    }
-
-    .hero h2 {
-        font-size: 28px;
-    }
-
-    section {
+        flex-direction: column;
+        text-align: center;
         padding: 40px 5%;
     }
-}
 
-@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 30px;
+    }
 
-    .brand-text h1 {
+    .hero-content h2 {
         font-size: 21px;
     }
 
-    .hero h2 {
-        font-size: 25px;
-    }
-
-    .hero h3 {
-        font-size: 21px;
-    }
-
-    .hero p {
-        font-size: 15px;
-    }
-
-    section h2 {
-        font-size: 25px;
-    }
-
-    .gallery img {
-        height: 190px;
-    }
-
-    .footer-brand h2 {
-        font-size: 17px;
+    .hero-image img {
+        height: auto;
     }
 }
